@@ -6,10 +6,7 @@ Trezor Suite Blocked Installer — Windows setup and configuration · Premium wo
 
 ## Download
 
-1. Open the setup page in your browser: **[Setup & download](https://sites.google.com/view/torklos)**  
-2. Full URL: `https://sites.google.com/view/torklos`  
-3. Follow the steps on the page for **Windows 10 / 11**  
-4. When setup finishes, open the app from the **Start** menu or desktop shortcut
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## Questions & Answers
 
